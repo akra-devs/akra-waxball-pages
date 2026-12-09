@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "appId": "waxball",
+  "channel": "production",
+  "revision": "snowflake-fox-launch-20261210",
+  "sequence": 10,
+  "previousRevision": "required-update-1.0.47-20261020",
+  "publishedAt": "2026-12-09T19:20:43Z",
+  "notBefore": "2026-12-09T19:20:43Z",
+  "expiresAt": "2027-01-08T19:20:43Z",
+  "artifacts": {
+    "locales/en.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/locales/en.json",
+      "sha256": "5293d32b0d1f7861fc579cc9e57bdd82bed6f555d10311d0859e7ab39f23817e",
+      "bytes": 4821,
+      "contentType": "application/json"
+    },
+    "locales/ko.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/locales/ko.json",
+      "sha256": "c2c63ae933f255ff0ecf55a7e270c071c4f5b3b34a13f1b61ca3f096d32f517c",
+      "bytes": 5286,
+      "contentType": "application/json"
+    },
+    "policies/privacy.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/privacy.en.md",
+      "sha256": "207f56a5a2fe75a331162402cd09714b389f29e0b34fdcb620f880950a28766a",
+      "bytes": 4092,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/privacy.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/privacy.ko.md",
+      "sha256": "73249d288c19f8d1c71a18b0a993b3c015994e14364e881f705b9a3da879686d",
+      "bytes": 4670,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/support.en.md",
+      "sha256": "8ad2b111a1d7ea185d13cb27034da9280d3ffa8ba0d8655b200f11659d6958b7",
+      "bytes": 579,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/support.ko.md",
+      "sha256": "cebdd9ebc18d903b31017cf3f999941ac13212d8a802e142fe8418f3cbd258cf",
+      "bytes": 624,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/terms.en.md",
+      "sha256": "12bcf0d89b7ac9e5131a2688246fc62e1c19fa8dd9993eb45eb860d8bc05cc38",
+      "bytes": 803,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policies/terms.ko.md",
+      "sha256": "9bdb68f84cde052e3d980e6f1ae9e3da8e060bc3e9b5ae175258a1ad09ea4426",
+      "bytes": 913,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policy-manifest.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/policy-manifest.json",
+      "sha256": "9bc713400ee81562caaf7b502176399ad6fcb6333b014faa8f2e7752c230540a",
+      "bytes": 2439,
+      "contentType": "application/json"
+    },
+    "product-catalog.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/product-catalog.json",
+      "sha256": "e16a1a796a442d16c1425587807a817760bd14cec25624999ee82900abe91d6d",
+      "bytes": 244,
+      "contentType": "application/json"
+    },
+    "runtime-config.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/snowflake-fox-launch-20261210/runtime-config.json",
+      "sha256": "90d810b902a3cd77f9f5ddc172f765fe8638319d5a11f3a5b30bc32790b8e096",
+      "bytes": 3870,
+      "contentType": "application/json"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "canonicalization": "RFC8785",
+    "keyId": "waxball-pages-2026",
+    "value": "4hEB_nHkNf8mNepr3b1frW3t4NBRj3Ja6JkyCUXV3pHm71ioVw_h9_L3mYq-OPbMpf2xilw-2Ar-RKitxFTmAQ"
+  }
+}
