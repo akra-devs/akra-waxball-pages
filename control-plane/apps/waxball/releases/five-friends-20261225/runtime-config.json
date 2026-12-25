@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "appId": "waxball",
+  "revision": "five-friends-20261225",
+  "channel": "production",
+  "operations": {
+    "mode": "active",
+    "window": null,
+    "titleKey": "operations.active.title",
+    "bodyKey": "operations.active.body",
+    "readOnlyCapabilities": [],
+    "supportUrl": "https://github.com/akra-devs",
+    "versionPolicy": {
+      "minimum": {
+        "android": "1.0.47"
+      },
+      "recommended": {},
+      "storeUrls": {
+        "android": "https://play.google.com/store/apps/details?id=kr.akra.waxball"
+      },
+      "recommendedDisplayPolicy": "oncePerVersion"
+    },
+    "notices": [
+      {
+        "id": "five-friends-20261225",
+        "revision": 1,
+        "kind": "notice",
+        "severity": "info",
+        "priority": 250,
+        "blocking": false,
+        "dismissible": true,
+        "placement": "dialog",
+        "displayPolicy": "untilDismissed",
+        "startsAt": "2026-12-25T07:33:11Z",
+        "endsAt": "2027-01-24T07:33:11Z",
+        "titleKey": "news.fivefriends.title",
+        "bodyKey": "news.fivefriends.body",
+        "targets": {
+          "platforms": [
+            "android"
+          ],
+          "minimumVersion": "1.0.53"
+        }
+      }
+    ],
+    "migration": null
+  },
+  "features": {
+    "ads.enabled": true,
+    "ads.configuration_authority": "application",
+    "economy.policy_authority": "application",
+    "legal.presentation_authority": "application",
+    "content.remote_enabled": false
+  }
+}

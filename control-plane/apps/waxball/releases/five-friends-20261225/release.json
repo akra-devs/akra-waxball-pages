@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "appId": "waxball",
+  "channel": "production",
+  "revision": "five-friends-20261225",
+  "sequence": 12,
+  "previousRevision": "camellia-bunny-launch-20261217",
+  "publishedAt": "2026-12-25T07:33:11Z",
+  "notBefore": "2026-12-25T07:33:11Z",
+  "expiresAt": "2027-01-24T07:33:11Z",
+  "artifacts": {
+    "locales/en.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/locales/en.json",
+      "sha256": "8b592ad5117d5a26fff3be2a29ddf37673fcead9a7a90e12d2bfe21277913d63",
+      "bytes": 5745,
+      "contentType": "application/json"
+    },
+    "locales/ko.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/locales/ko.json",
+      "sha256": "83a5ef29468de7ccfdcda243deea5825604692c9325de021e23885e3c3cbb304",
+      "bytes": 6400,
+      "contentType": "application/json"
+    },
+    "policies/privacy.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/privacy.en.md",
+      "sha256": "207f56a5a2fe75a331162402cd09714b389f29e0b34fdcb620f880950a28766a",
+      "bytes": 4092,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/privacy.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/privacy.ko.md",
+      "sha256": "73249d288c19f8d1c71a18b0a993b3c015994e14364e881f705b9a3da879686d",
+      "bytes": 4670,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/support.en.md",
+      "sha256": "8ad2b111a1d7ea185d13cb27034da9280d3ffa8ba0d8655b200f11659d6958b7",
+      "bytes": 579,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/support.ko.md",
+      "sha256": "cebdd9ebc18d903b31017cf3f999941ac13212d8a802e142fe8418f3cbd258cf",
+      "bytes": 624,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/terms.en.md",
+      "sha256": "12bcf0d89b7ac9e5131a2688246fc62e1c19fa8dd9993eb45eb860d8bc05cc38",
+      "bytes": 803,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policies/terms.ko.md",
+      "sha256": "9bdb68f84cde052e3d980e6f1ae9e3da8e060bc3e9b5ae175258a1ad09ea4426",
+      "bytes": 913,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policy-manifest.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/policy-manifest.json",
+      "sha256": "c9e1ad96f3d73ee202bc9be6b5d44fc7cc94c97613a404d9c6dd696a45a7e3e2",
+      "bytes": 2383,
+      "contentType": "application/json"
+    },
+    "product-catalog.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/product-catalog.json",
+      "sha256": "c280f3907b4ffa360f0c0140f936f776c40954030da2f8933dd4fd7d24fac304",
+      "bytes": 236,
+      "contentType": "application/json"
+    },
+    "runtime-config.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/five-friends-20261225/runtime-config.json",
+      "sha256": "b785958b2375f595425ff1a478b15263bde3b30af607ef8ffc965cb1abf584c6",
+      "bytes": 1486,
+      "contentType": "application/json"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "canonicalization": "RFC8785",
+    "keyId": "waxball-pages-2026",
+    "value": "EHQiWYCVg6q9FEW9o3CdU_7eq_PUN4usNMluJgh0cNJ1THPj3AuRlufZ9LR2K11m_grljikSZdx87shV6BhBCA"
+  }
+}
