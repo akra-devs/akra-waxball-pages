@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "appId": "waxball",
+  "channel": "production",
+  "revision": "required-update-1.0.53-20261225",
+  "sequence": 13,
+  "previousRevision": "five-friends-20261225",
+  "publishedAt": "2026-12-25T07:40:07Z",
+  "notBefore": "2026-12-25T07:40:07Z",
+  "expiresAt": "2027-01-24T07:40:07Z",
+  "artifacts": {
+    "locales/en.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/locales/en.json",
+      "sha256": "086e969b33c39179069071f65215bb911a702e9fa540423ce72b7328838bbfda",
+      "bytes": 5746,
+      "contentType": "application/json"
+    },
+    "locales/ko.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/locales/ko.json",
+      "sha256": "8fd98dc03f6d5ef4f879a770b1645fbce068878707babf13fd07e0fc8be31dca",
+      "bytes": 6416,
+      "contentType": "application/json"
+    },
+    "policies/privacy.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/privacy.en.md",
+      "sha256": "207f56a5a2fe75a331162402cd09714b389f29e0b34fdcb620f880950a28766a",
+      "bytes": 4092,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/privacy.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/privacy.ko.md",
+      "sha256": "73249d288c19f8d1c71a18b0a993b3c015994e14364e881f705b9a3da879686d",
+      "bytes": 4670,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/support.en.md",
+      "sha256": "8ad2b111a1d7ea185d13cb27034da9280d3ffa8ba0d8655b200f11659d6958b7",
+      "bytes": 579,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/support.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/support.ko.md",
+      "sha256": "cebdd9ebc18d903b31017cf3f999941ac13212d8a802e142fe8418f3cbd258cf",
+      "bytes": 624,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.en.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/terms.en.md",
+      "sha256": "12bcf0d89b7ac9e5131a2688246fc62e1c19fa8dd9993eb45eb860d8bc05cc38",
+      "bytes": 803,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policies/terms.ko.md": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policies/terms.ko.md",
+      "sha256": "9bdb68f84cde052e3d980e6f1ae9e3da8e060bc3e9b5ae175258a1ad09ea4426",
+      "bytes": 913,
+      "contentType": "text/markdown; charset=utf-8"
+    },
+    "policy-manifest.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/policy-manifest.json",
+      "sha256": "f3f7414ef11e4702bd21a7922c0d32a214be94ca35dc6b1eed0fe0ab87837785",
+      "bytes": 2453,
+      "contentType": "application/json"
+    },
+    "product-catalog.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/product-catalog.json",
+      "sha256": "3ddb082ef87ad576af0772e82aec88b58c9e47a39725afc40080019a22360905",
+      "bytes": 246,
+      "contentType": "application/json"
+    },
+    "runtime-config.json": {
+      "url": "https://waxball.akra.kr/control-plane/apps/waxball/releases/required-update-1.0.53-20261225/runtime-config.json",
+      "sha256": "f12e0fbd68ac4b627527af1eac34b2b8fac232e2024c4d993e62a8e64b568398",
+      "bytes": 1496,
+      "contentType": "application/json"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "canonicalization": "RFC8785",
+    "keyId": "waxball-pages-2026",
+    "value": "22JiezqArGChAuUBpt6x9B9i7yeMEoXkU_yHYKyMmqEcb0a1jQi_plHAOyZPOpi3w2G1NkNv-YjhJ_uckagNAA"
+  }
+}
